@@ -5,9 +5,7 @@ Some statistics on the clock drift:
 Node name: drift microseconds / second 
 
 m3-7: 118.663046419  
-
 m3-6: 118.285458362  
-
 m3-5: 119.545285748
 m3-4: 117.520858409
 m3-3: 119.835819921
