@@ -1,0 +1,1 @@
+The clock drift of the M3 node is assessed by comparing it to the time in the SSH frontend. However this time is not precise so it is better to use the time given by a GPS. The PPS sends a pulse each second. We then have a more precise way to measure the drift.
