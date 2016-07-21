@@ -1,5 +1,7 @@
 [[/Images/drift.png|alt=clock_drift]]
 
+The clocks of the M3 nodes each have a time drift of around 120 ppm. This drift is much higher than the expected drift of an ordinary quartz clock (around 1 ppm).
+
 Some statistics on the clock drift:
 
 Node name: drift microseconds / second 
