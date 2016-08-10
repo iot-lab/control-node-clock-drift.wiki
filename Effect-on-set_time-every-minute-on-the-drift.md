@@ -2,5 +2,3 @@ We set up a periodic set_time command: every minute a set_time is sent to the co
 
 
 [[/Images/set_time_60s.png|alt=set_time]]
-
-
