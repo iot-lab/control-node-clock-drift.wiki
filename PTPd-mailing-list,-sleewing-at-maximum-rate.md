@@ -37,3 +37,9 @@ Configuration:
 
 * [PTPD slave](https://raw.githubusercontent.com/wiki/iot-lab/control-node-clock-drift/Images/images_ptpd_mailing_list/ptpd_slave.conf)
 * [PTPD master]( https://raw.githubusercontent.com/wiki/iot-lab/control-node-clock-drift/Images/images_ptpd_mailing_list/ptpd_master.conf)
+
+Logs:
+
+* [ptpd2.log](https://raw.githubusercontent.com/wiki/iot-lab/control-node-clock-drift/Images/images_ptpd_mailing_list/ptpd2.log)
+* [ptpd2.stat](https://raw.githubusercontent.com/wiki/iot-lab/control-node-clock-drift/Images/images_ptpd_mailing_list/ptpd2.stat)
+* [ptpd2.status](https://raw.githubusercontent.com/wiki/iot-lab/control-node-clock-drift/Images/images_ptpd_mailing_list/ptpd2.status)
