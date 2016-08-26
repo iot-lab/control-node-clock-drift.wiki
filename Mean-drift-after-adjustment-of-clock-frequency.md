@@ -1,4 +1,4 @@
-[[/Images/practical_best_frequency.png|alt=clock_drift_32771.823]]
+
 
 After assessing the mean drift of around 5 ppm with the theoretical frequency of 32771.962, we adjust it to further reduce the mean drift. 
 
