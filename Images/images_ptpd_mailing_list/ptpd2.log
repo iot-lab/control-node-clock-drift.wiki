@@ -1,0 +1,137 @@
+2016-08-18 10:43:23.658988 ptpd2[1983].eth0 (info)      (slv) Wrote observed drift to /var/run/ptpd2_kernelclock.drift
+2016-08-18 10:43:23.659751 ptpd2[1983].eth0 (notice)    (___) Shutdown on close signal
+2016-08-18 10:43:27.034324 ptpd2[2210].startup (info)      (___)   Info:    Now running as a daemon
+2016-08-18 10:43:27.035545 ptpd2[2210].startup (info)      (___) Successfully acquired lock on /var/run/ptpd2.lock
+2016-08-18 10:43:27.035880 ptpd2[2210].startup (info)      (___) Successfully bound ptpd2 to CPU core 0
+2016-08-18 10:43:27.036247 ptpd2[2210].startup (notice)    (___) PTPDv2 started successfully on eth0 using "slaveonly" preset (PID 2210)
+2016-08-18 10:43:27.057365 ptpd2[2210].eth0 (info)      (init) Observed drift loaded from /var/run/ptpd2_kernelclock.drift: 997285
+2016-08-18 10:43:27.119895 ptpd2[2210].eth0 (notice)    (lstn_init) Now in state: PTP_LISTENING
+2016-08-18 10:43:27.620567 ptpd2[2210].eth0 (info)      (lstn_init) New best master selected: 0024e8fffe41fc6b(unknown)/01
+2016-08-18 10:43:27.620902 ptpd2[2210].eth0 (notice)    (slv) Now in state: PTP_SLAVE, Best master: 0024e8fffe41fc6b(unknown)/01
+2016-08-18 10:43:28.620292 ptpd2[2210].eth0 (notice)    (slv) Received first Sync from Master
+2016-08-18 10:43:29.625449 ptpd2[2210].eth0 (notice)    (slv) Received first Delay Response from Master
+2016-08-18 10:43:30.450797 ptpd2[2210].eth0 (info)      (slv) Wrote observed drift to /var/run/ptpd2_kernelclock.drift
+2016-08-18 10:43:30.451499 ptpd2[2210].eth0 (notice)    (___) Shutdown on close signal
+2016-08-18 10:43:30.523856 ptpd2[2264].startup (info)      (___)   Info:    Now running as a daemon
+2016-08-18 10:43:30.525047 ptpd2[2264].startup (info)      (___) Successfully acquired lock on /var/run/ptpd2.lock
+2016-08-18 10:43:30.525382 ptpd2[2264].startup (info)      (___) Successfully bound ptpd2 to CPU core 0
+2016-08-18 10:43:30.525626 ptpd2[2264].startup (notice)    (___) PTPDv2 started successfully on eth0 using "slaveonly" preset (PID 2264)
+2016-08-18 10:43:30.534232 ptpd2[2264].eth0 (info)      (init) Observed drift loaded from /var/run/ptpd2_kernelclock.drift: 997181
+2016-08-18 10:43:30.596946 ptpd2[2264].eth0 (notice)    (lstn_init) Now in state: PTP_LISTENING
+2016-08-18 10:43:31.620384 ptpd2[2264].eth0 (info)      (lstn_init) New best master selected: 0024e8fffe41fc6b(unknown)/01
+2016-08-18 10:43:31.620750 ptpd2[2264].eth0 (notice)    (slv) Now in state: PTP_SLAVE, Best master: 0024e8fffe41fc6b(unknown)/01
+2016-08-18 10:43:32.620902 ptpd2[2264].eth0 (notice)    (slv) Received first Sync from Master
+2016-08-18 10:43:33.599693 ptpd2[2264].eth0 (notice)    (slv) Received first Delay Response from Master
+2016-08-18 10:49:50.737627 ptpd2[2264].eth0 (info)      (slv) Wrote observed drift to /var/run/ptpd2_kernelclock.drift
+2016-08-18 10:49:50.738481 ptpd2[2264].eth0 (notice)    (___) Shutdown on close signal
+2016-08-18 10:49:58.160737 ptpd2[2419].startup (info)      (___)   Info:    Now running as a daemon
+2016-08-18 10:49:58.166264 ptpd2[2419].startup (info)      (___) Successfully acquired lock on /var/run/ptpd2.lock
+2016-08-18 10:49:58.171180 ptpd2[2419].startup (info)      (___) Successfully bound ptpd2 to CPU core 0
+2016-08-18 10:49:58.172340 ptpd2[2419].startup (notice)    (___) PTPDv2 started successfully on eth0 using "slaveonly" preset (PID 2419)
+2016-08-18 10:49:58.184584 ptpd2[2419].eth0 (error)     (init) Could not open drift file: /var/run/ptpd2_kernelclock.drift - using current kernel frequency offset      (strerror: No such file or directory)
+2016-08-18 10:49:58.185164 ptpd2[2419].eth0 (info)      (init) Observed_drift loaded from kernel: -0
+2016-08-18 10:49:58.247390 ptpd2[2419].eth0 (notice)    (lstn_init) Now in state: PTP_LISTENING
+2016-08-18 10:49:59.622336 ptpd2[2419].eth0 (info)      (lstn_init) New best master selected: 0024e8fffe41fc6b(unknown)/01
+2016-08-18 10:49:59.629570 ptpd2[2419].eth0 (notice)    (slv) Now in state: PTP_SLAVE, Best master: 0024e8fffe41fc6b(unknown)/01
+2016-08-18 10:50:00.621321 ptpd2[2419].eth0 (notice)    (slv) Received first Sync from Master
+2016-08-18 10:50:01.569410 ptpd2[2419].eth0 (notice)    (slv) Received first Delay Response from Master
+2016-08-18 10:57:14.615950 ptpd2[2419].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 11:00:00.613783 ptpd2[2419].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 11:05:00.610854 ptpd2[2419].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 11:10:00.606459 ptpd2[2419].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 11:15:00.602523 ptpd2[2419].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 11:20:00.598830 ptpd2[2419].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 11:20:40.572249 ptpd2[2419].eth0 (notice)    (___) Shutdown on close signal
+2016-08-18 11:20:44.233199 ptpd2[3402].startup (info)      (___)   Info:    Now running as a daemon
+2016-08-18 11:20:44.244216 ptpd2[3402].startup (info)      (___) Successfully acquired lock on /var/run/ptpd2.lock
+2016-08-18 11:20:44.248702 ptpd2[3402].startup (info)      (___) Successfully bound ptpd2 to CPU core 0
+2016-08-18 11:20:44.253859 ptpd2[3402].startup (notice)    (___) PTPDv2 started successfully on eth0 using "slaveonly" preset (PID 3402)
+2016-08-18 11:20:44.259566 ptpd2[3402].startup (info)      (___) TimingService.PTP0: PTP service init
+2016-08-18 11:20:44.292708 ptpd2[3402].eth0 (notice)    (init) Drift file /var/run/ptpd2_kernelclock.drift not found - will be initialised on write
+2016-08-18 11:20:44.293807 ptpd2[3402].eth0 (info)      (init) Observed_drift loaded from kernel: 0 ppb
+2016-08-18 11:20:44.399093 ptpd2[3402].eth0 (notice)    (lstn_init) Now in state: PTP_LISTENING
+2016-08-18 11:20:45.598067 ptpd2[3402].eth0 (info)      (lstn_init) New best master selected: 0024e8fffe41fc6b(unknown)/1
+2016-08-18 11:20:45.609725 ptpd2[3402].eth0 (notice)    (slv) Now in state: PTP_SLAVE, Best master: 0024e8fffe41fc6b(unknown)/1 (IPv4:172.16.23.254)
+2016-08-18 11:20:46.598464 ptpd2[3402].eth0 (notice)    (slv) Received first Sync from Master
+2016-08-18 11:20:47.612929 ptpd2[3402].eth0 (notice)    (slv) Received first Delay Response from Master
+2016-08-18 11:20:48.030562 ptpd2[3402].eth0 (info)      (slv) TimingService: Timing domain shutting down
+2016-08-18 11:20:48.030898 ptpd2[3402].eth0 (info)      (slv) TimingService.PTP0: PTP service shutdown
+2016-08-18 11:20:48.031783 ptpd2[3402].eth0 (info)      (dsbl) Wrote observed drift (-22852 ppb) to /var/run/ptpd2_kernelclock.drift
+2016-08-18 11:20:48.140822 ptpd2[3458].startup (info)      (___)   Info:    Now running as a daemon
+2016-08-18 11:20:48.147201 ptpd2[3458].startup (info)      (___) Successfully acquired lock on /var/run/ptpd2.lock
+2016-08-18 11:20:48.149611 ptpd2[3458].startup (info)      (___) Successfully bound ptpd2 to CPU core 0
+2016-08-18 11:20:48.156478 ptpd2[3458].startup (notice)    (___) PTPDv2 started successfully on eth0 using "slaveonly" preset (PID 3458)
+2016-08-18 11:20:48.157180 ptpd2[3458].startup (info)      (___) TimingService.PTP0: PTP service init
+2016-08-18 11:20:48.184646 ptpd2[3458].eth0 (info)      (init) Observed drift loaded from /var/run/ptpd2_kernelclock.drift: -22852 ppb
+2016-08-18 11:20:48.286178 ptpd2[3458].eth0 (notice)    (lstn_init) Now in state: PTP_LISTENING
+2016-08-18 11:20:49.600203 ptpd2[3458].eth0 (info)      (lstn_init) New best master selected: 0024e8fffe41fc6b(unknown)/1
+2016-08-18 11:20:49.609755 ptpd2[3458].eth0 (notice)    (slv) Now in state: PTP_SLAVE, Best master: 0024e8fffe41fc6b(unknown)/1 (IPv4:172.16.23.254)
+2016-08-18 11:20:50.598098 ptpd2[3458].eth0 (notice)    (slv) Received first Sync from Master
+2016-08-18 11:20:51.610640 ptpd2[3458].eth0 (notice)    (slv) Received first Delay Response from Master
+2016-08-18 11:20:58.157943 ptpd2[3458].eth0 (notice)    (slv) TimingService.PTP0: elected best TimingService
+2016-08-18 11:20:58.158858 ptpd2[3458].eth0 (info)      (slv) TimingService.PTP0: acquired clock control
+2016-08-18 11:21:32.600600 ptpd2[3458].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 11:21:33.599685 ptpd2[3458].eth0 (error)     (slv) Error while writing statistics      (strerror: No such file or directory)
+2016-08-18 11:22:47.671309 ptpd2[3458].eth0 (info)      (slv) TimingService: Timing domain shutting down
+2016-08-18 11:22:47.671615 ptpd2[3458].eth0 (info)      (slv) TimingService.PTP0: PTP service shutdown
+2016-08-18 11:22:55.130660 ptpd2[3542].startup (info)      (___)   Info:    Now running as a daemon
+2016-08-18 11:22:55.138782 ptpd2[3542].startup (info)      (___) Successfully acquired lock on /var/run/ptpd2.lock
+2016-08-18 11:22:55.143850 ptpd2[3542].startup (info)      (___) Successfully bound ptpd2 to CPU core 0
+2016-08-18 11:22:55.147819 ptpd2[3542].startup (notice)    (___) PTPDv2 started successfully on eth0 using "slaveonly" preset (PID 3542)
+2016-08-18 11:22:55.148430 ptpd2[3542].startup (info)      (___) TimingService.PTP0: PTP service init
+2016-08-18 11:22:55.165223 ptpd2[3542].eth0 (notice)    (init) Drift file /var/run/ptpd2_kernelclock.drift not found - will be initialised on write
+2016-08-18 11:22:55.169070 ptpd2[3542].eth0 (info)      (init) Observed_drift loaded from kernel: 0 ppb
+2016-08-18 11:22:55.270287 ptpd2[3542].eth0 (notice)    (lstn_init) Now in state: PTP_LISTENING
+2016-08-18 11:22:55.596835 ptpd2[3542].eth0 (info)      (lstn_init) New best master selected: 0024e8fffe41fc6b(unknown)/1
+2016-08-18 11:22:55.597995 ptpd2[3542].eth0 (notice)    (slv) Now in state: PTP_SLAVE, Best master: 0024e8fffe41fc6b(unknown)/1 (IPv4:172.16.23.254)
+2016-08-18 11:22:56.597396 ptpd2[3542].eth0 (notice)    (slv) Received first Sync from Master
+2016-08-18 11:22:57.613528 ptpd2[3542].eth0 (notice)    (slv) Received first Delay Response from Master
+2016-08-18 11:23:05.149242 ptpd2[3542].eth0 (notice)    (slv) TimingService.PTP0: elected best TimingService
+2016-08-18 11:23:05.149853 ptpd2[3542].eth0 (info)      (slv) TimingService.PTP0: acquired clock control
+2016-08-18 11:27:02.629188 ptpd2[3542].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 11:27:55.618110 ptpd2[3542].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 11:32:55.619239 ptpd2[3542].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 11:37:55.619301 ptpd2[3542].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 11:40:35.606361 ptpd2[3542].eth0 (warning)   (slv) No active masters present. Resetting port.
+2016-08-18 11:40:35.710731 ptpd2[3542].eth0 (notice)    (lstn_reset) Now in state: PTP_LISTENING
+2016-08-18 11:40:39.243660 ptpd2[3542].eth0 (notice)    (slv) Now in state: PTP_SLAVE, Best master: 0024e8fffe41fc6b(unknown)/1
+2016-08-18 11:40:39.749428 ptpd2[3542].eth0 (info)      (slv) TimingService: Timing domain shutting down
+2016-08-18 11:40:39.749733 ptpd2[3542].eth0 (info)      (slv) TimingService.PTP0: PTP service shutdown
+2016-08-18 11:40:47.254708 ptpd2[4097].startup (info)      (___)   Info:    Now running as a daemon
+2016-08-18 11:40:47.260418 ptpd2[4097].startup (info)      (___) Successfully acquired lock on /var/run/ptpd2.lock
+2016-08-18 11:40:47.265700 ptpd2[4097].startup (info)      (___) Successfully bound ptpd2 to CPU core 0
+2016-08-18 11:40:47.269181 ptpd2[4097].startup (notice)    (___) PTPDv2 started successfully on eth0 using "slaveonly" preset (PID 4097)
+2016-08-18 11:40:47.272845 ptpd2[4097].startup (info)      (___) TimingService.PTP0: PTP service init
+2016-08-18 11:40:47.293363 ptpd2[4097].eth0 (notice)    (init) Drift file /var/run/ptpd2_kernelclock.drift not found - will be initialised on write
+2016-08-18 11:40:47.293912 ptpd2[4097].eth0 (info)      (init) Observed_drift loaded from kernel: 0 ppb
+2016-08-18 11:40:47.395129 ptpd2[4097].eth0 (notice)    (lstn_init) Now in state: PTP_LISTENING
+2016-08-18 11:40:49.243036 ptpd2[4097].eth0 (info)      (lstn_init) New best master selected: 0024e8fffe41fc6b(unknown)/1
+2016-08-18 11:40:49.244288 ptpd2[4097].eth0 (notice)    (slv) Now in state: PTP_SLAVE, Best master: 0024e8fffe41fc6b(unknown)/1 (IPv4:172.16.23.254)
+2016-08-18 11:40:50.243261 ptpd2[4097].eth0 (notice)    (slv) Received first Sync from Master
+2016-08-18 11:40:51.253409 ptpd2[4097].eth0 (notice)    (slv) Received first Delay Response from Master
+2016-08-18 11:40:57.274054 ptpd2[4097].eth0 (notice)    (slv) TimingService.PTP0: elected best TimingService
+2016-08-18 11:40:57.275763 ptpd2[4097].eth0 (info)      (slv) TimingService.PTP0: acquired clock control
+2016-08-18 11:46:17.259232 ptpd2[4097].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 11:50:49.259171 ptpd2[4097].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 11:55:50.244828 ptpd2[4097].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 12:00:50.240616 ptpd2[4097].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 12:05:50.249253 ptpd2[4097].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 12:10:50.230454 ptpd2[4097].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 12:15:50.226945 ptpd2[4097].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 12:20:50.229142 ptpd2[4097].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 12:25:50.219072 ptpd2[4097].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 12:30:50.219255 ptpd2[4097].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 12:35:50.204973 ptpd2[4097].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 12:40:50.209093 ptpd2[4097].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 12:45:50.199510 ptpd2[4097].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 12:50:50.199511 ptpd2[4097].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 12:55:50.185412 ptpd2[4097].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 13:00:50.189471 ptpd2[4097].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 13:05:50.175219 ptpd2[4097].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 13:10:50.179217 ptpd2[4097].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 13:15:50.169665 ptpd2[4097].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 13:20:50.161426 ptpd2[4097].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 13:25:50.156421 ptpd2[4097].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 13:30:50.154804 ptpd2[4097].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 13:35:50.147907 ptpd2[4097].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
+2016-08-18 13:40:50.142841 ptpd2[4097].eth0 (notice)    (slv) Servo: Going to slew the clock with the maximum frequency adjustment
