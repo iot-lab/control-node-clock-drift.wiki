@@ -1,1 +1,1 @@
-[Internship report](https://raw.githubusercontent.com/wiki/iot-lab/control-node-clock-drift/Rapport_stage_INRIA.pdf)
+[Internship report](Rapport_stage_INRIA.pdf)
