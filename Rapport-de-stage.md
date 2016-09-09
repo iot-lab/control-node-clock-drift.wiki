@@ -1,1 +1,1 @@
-[[Rapport_stage_INRIA.pdf|alt=rapport_stage_Moctar_Ba]]
+[Rapport de stage](/Rapport_stage_INRIA.pdf)
